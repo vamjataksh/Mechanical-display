@@ -7,4 +7,7 @@ Or watch the YouTube video below (Link: https://youtu.be/np4NRMKOG6U)
 
 [![Video Title](https://img.youtube.com/vi/np4NRMKOG6U/0.jpg)](https://www.youtube.com/watch?v=np4NRMKOG6U)
 
+And part 2 (Link: https://youtu.be/rSe9YtodGEI)
+[![Video Title](https://img.youtube.com/vi/rSe9YtodGEI/0.jpg)](https://www.youtube.com/watch?v=rSe9YtodGEI)
+
 This project falls under the CC BY-NC-SA 4.0 Licence
