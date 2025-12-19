@@ -1,6 +1,7 @@
 #ifndef COUNTER_H
 #define COUNTER_H
-#include <Arduino.h>  // Include Arduino functions like delay(), pinMode(), etc.
+#include <Arduino.h>
+//include test  // Include Arduino functions like delay(), pinMode(), etc.
 
 // Function prototypes (public)
 void setupCounter();
